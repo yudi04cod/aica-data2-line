@@ -1,0 +1,1 @@
+I renamed every variable to data2 because descriptive names gave the codebase 400 ways to be wrong, and data2 can only be wrong once.
